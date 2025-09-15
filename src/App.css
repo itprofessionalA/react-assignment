@@ -1,0 +1,25 @@
+.App {
+  text-align: center;
+}
+
+.containerSize {
+  padding-left: 520px;
+  padding-right: 12px;
+}
+.nav-item{
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.bgc{
+  background-color: #292738;
+}
+
+.tech{
+  padding: '5px 0px 10px 0px';
+  border-radius: '5px';
+}
+
+.colr{
+  color: #fff;
+}
